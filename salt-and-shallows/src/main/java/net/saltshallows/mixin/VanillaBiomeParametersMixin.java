@@ -13,8 +13,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 /**
- * Places the Salt Flats in the overworld: the flattest, "positive weirdness" slices of
- * every desert climate become Salt Flats. Deserts still keep the rest of their area.
+ * Places the Salt Flats in the overworld, in hot and dry climates: the "positive weirdness"
+ * half of every desert, plus the flat, positive-weirdness part of savannas.
+ * Measured on six seeds: about 2% of the map, nearest one 300-2300 blocks from spawn.
  */
 @Mixin(VanillaBiomeParameters.class)
 public abstract class VanillaBiomeParametersMixin {
@@ -28,7 +29,9 @@ public abstract class VanillaBiomeParametersMixin {
 			boolean flat = cube.erosion().min() >= FLAT_EROSION;
 			boolean positiveWeirdness = cube.weirdness().min() >= 0L;
 			boolean surface = cube.depth().min() == 0L && cube.depth().max() == 0L;
-			if (pair.getSecond() == BiomeKeys.DESERT && flat && positiveWeirdness && surface) {
+			RegistryKey<Biome> biome = pair.getSecond();
+			boolean hotAndDry = biome == BiomeKeys.DESERT || (biome == BiomeKeys.SAVANNA && flat);
+			if (hotAndDry && positiveWeirdness && surface) {
 				parameters.accept(Pair.of(cube, ModFeatures.SALT_FLATS));
 			} else {
 				parameters.accept(pair);

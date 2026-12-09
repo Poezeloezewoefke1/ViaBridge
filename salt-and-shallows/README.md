@@ -9,7 +9,7 @@ and the things that live (and sleep) there.
 ./gradlew build
 ```
 
-The mod jar is `build/libs/salt-and-shallows-1.0.0.jar`. It needs Fabric Loader 0.18+ and Fabric API.
+The mod jar is `build/libs/salt-and-shallows-1.0.1.jar`. It needs Fabric Loader 0.18+ and Fabric API.
 
 ## Test in game
 
