@@ -1,0 +1,21 @@
+{
+  "values": [
+    "shallows:rose_salt",
+    "shallows:polished_rose_salt",
+    "shallows:rose_salt_bricks",
+    "shallows:cracked_rose_salt_bricks",
+    "shallows:chiseled_rose_salt_bricks",
+    "shallows:rose_salt_stairs",
+    "shallows:rose_salt_slab",
+    "shallows:rose_salt_wall",
+    "shallows:polished_rose_salt_stairs",
+    "shallows:polished_rose_salt_slab",
+    "shallows:polished_rose_salt_wall",
+    "shallows:rose_salt_brick_stairs",
+    "shallows:rose_salt_brick_slab",
+    "shallows:rose_salt_brick_wall",
+    "shallows:salt_lamp",
+    "shallows:salt_pan",
+    "shallows:salt_crystal"
+  ]
+}

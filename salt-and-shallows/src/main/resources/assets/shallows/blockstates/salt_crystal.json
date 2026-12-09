@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "shallows:block/salt_crystal"
+    }
+  }
+}

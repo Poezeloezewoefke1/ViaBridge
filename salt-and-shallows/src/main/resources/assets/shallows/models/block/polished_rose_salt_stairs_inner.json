@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "shallows:block/polished_rose_salt",
+    "side": "shallows:block/polished_rose_salt",
+    "top": "shallows:block/polished_rose_salt"
+  }
+}

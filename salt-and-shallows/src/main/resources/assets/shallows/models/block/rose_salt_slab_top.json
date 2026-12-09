@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "shallows:block/rose_salt",
+    "side": "shallows:block/rose_salt",
+    "top": "shallows:block/rose_salt"
+  }
+}

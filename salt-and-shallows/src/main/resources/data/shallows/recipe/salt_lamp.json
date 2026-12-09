@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "S": "shallows:salt",
+    "T": "minecraft:torch",
+    "P": "shallows:polished_rose_salt"
+  },
+  "pattern": [
+    " S ",
+    "STS",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "shallows:salt_lamp"
+  }
+}

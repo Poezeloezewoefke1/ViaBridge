@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "shallows:entities/brine_shrimp",
+  "pools": []
+}

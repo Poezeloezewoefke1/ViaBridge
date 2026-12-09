@@ -1,0 +1,685 @@
+{
+  "block.rose_salt.break": {
+    "sounds": [
+      {
+        "name": "minecraft:block/calcite/break1",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/break2",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/break3",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/break4",
+        "pitch": 1.15
+      }
+    ]
+  },
+  "block.rose_salt.step": {
+    "sounds": [
+      {
+        "name": "minecraft:block/calcite/step1",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/step2",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/step3",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/step4",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/step5",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/step6",
+        "pitch": 1.15
+      }
+    ]
+  },
+  "block.rose_salt.place": {
+    "sounds": [
+      {
+        "name": "minecraft:block/calcite/place1",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/place2",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/place3",
+        "pitch": 1.15
+      },
+      {
+        "name": "minecraft:block/calcite/place4",
+        "pitch": 1.15
+      }
+    ]
+  },
+  "block.rose_salt.hit": {
+    "sounds": [
+      {
+        "name": "minecraft:block/calcite/step1",
+        "pitch": 1.15,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/step2",
+        "pitch": 1.15,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/step3",
+        "pitch": 1.15,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/step4",
+        "pitch": 1.15,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/step5",
+        "pitch": 1.15,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/step6",
+        "pitch": 1.15,
+        "volume": 0.6
+      }
+    ]
+  },
+  "block.rose_salt.fall": {
+    "sounds": [
+      {
+        "name": "minecraft:block/calcite/step1",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/calcite/step2",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/calcite/step3",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/calcite/step4",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/calcite/step5",
+        "pitch": 1.0
+      },
+      {
+        "name": "minecraft:block/calcite/step6",
+        "pitch": 1.0
+      }
+    ]
+  },
+  "block.salt_crust.break": {
+    "sounds": [
+      {
+        "name": "minecraft:dig/sand1",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand2",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand3",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand4",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:block/calcite/break1",
+        "pitch": 1.4,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:block/calcite/break2",
+        "pitch": 1.4,
+        "volume": 0.5
+      }
+    ]
+  },
+  "block.salt_crust.step": {
+    "sounds": [
+      {
+        "name": "minecraft:step/snow1",
+        "pitch": 0.85
+      },
+      {
+        "name": "minecraft:step/snow2",
+        "pitch": 0.85
+      },
+      {
+        "name": "minecraft:step/snow3",
+        "pitch": 0.85
+      },
+      {
+        "name": "minecraft:step/snow4",
+        "pitch": 0.85
+      }
+    ]
+  },
+  "block.salt_crust.place": {
+    "sounds": [
+      {
+        "name": "minecraft:dig/sand1",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand2",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand3",
+        "pitch": 1.3
+      },
+      {
+        "name": "minecraft:dig/sand4",
+        "pitch": 1.3
+      }
+    ]
+  },
+  "block.salt_crust.hit": {
+    "sounds": [
+      {
+        "name": "minecraft:step/snow1",
+        "pitch": 0.85,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:step/snow2",
+        "pitch": 0.85,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:step/snow3",
+        "pitch": 0.85,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:step/snow4",
+        "pitch": 0.85,
+        "volume": 0.5
+      }
+    ]
+  },
+  "block.salt_crust.fall": {
+    "sounds": [
+      {
+        "name": "minecraft:step/snow1",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:step/snow2",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:step/snow3",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:step/snow4",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "block.salt_pan.fill": {
+    "sounds": [
+      {
+        "name": "minecraft:item/bucket/empty1"
+      },
+      {
+        "name": "minecraft:liquid/splash",
+        "pitch": 1.4,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "subtitles.shallows.block.salt_pan.fill"
+  },
+  "block.salt_pan.harvest": {
+    "sounds": [
+      {
+        "name": "minecraft:item/brush/brushing_sand1",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/brush/brushing_sand2",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/brush/brushing_sand3",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/brush/brushing_sand4",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.shallows.block.salt_pan.harvest"
+  },
+  "block.salt_pan.dry": {
+    "sounds": [
+      {
+        "name": "minecraft:random/fizz",
+        "pitch": 1.6,
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "subtitles.shallows.block.salt_pan.dry"
+  },
+  "block.salt_lamp.on": {
+    "sounds": [
+      {
+        "name": "minecraft:block/copper_bulb/toggle",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.shallows.block.salt_lamp.on"
+  },
+  "block.salt_lamp.off": {
+    "sounds": [
+      {
+        "name": "minecraft:block/copper_bulb/toggle",
+        "pitch": 0.8
+      }
+    ],
+    "subtitle": "subtitles.shallows.block.salt_lamp.off"
+  },
+  "entity.flamingo.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/parrot/idle1",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:mob/parrot/idle2",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:mob/parrot/idle3",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:mob/parrot/idle4",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:mob/parrot/idle5",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:mob/parrot/idle6",
+        "pitch": 0.6
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.flamingo.ambient"
+  },
+  "entity.flamingo.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/parrot/hurt1",
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:mob/parrot/hurt2",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.flamingo.hurt"
+  },
+  "entity.flamingo.death": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/parrot/death1",
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:mob/parrot/death2",
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:mob/parrot/death3",
+        "pitch": 0.7
+      },
+      {
+        "name": "minecraft:mob/parrot/death4",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.flamingo.death"
+  },
+  "entity.flamingo.step": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/parrot/step1",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/parrot/step2",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/parrot/step3",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/parrot/step4",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/parrot/step5",
+        "pitch": 0.8
+      }
+    ]
+  },
+  "entity.flamingo.eat": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/frog/eat1",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:mob/frog/eat2",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:mob/frog/eat3",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:mob/frog/eat4",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.flamingo.eat"
+  },
+  "entity.flamingo.shed": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/chicken/plop",
+        "pitch": 1.4,
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.flamingo.shed"
+  },
+  "entity.brine_shrimp.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/fish/swim1",
+        "pitch": 1.8,
+        "volume": 0.3
+      },
+      {
+        "name": "minecraft:entity/fish/swim2",
+        "pitch": 1.8,
+        "volume": 0.3
+      },
+      {
+        "name": "minecraft:entity/fish/swim3",
+        "pitch": 1.8,
+        "volume": 0.3
+      },
+      {
+        "name": "minecraft:entity/fish/swim4",
+        "pitch": 1.8,
+        "volume": 0.3
+      }
+    ]
+  },
+  "entity.brine_shrimp.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/fish/hurt1",
+        "pitch": 1.8
+      },
+      {
+        "name": "minecraft:entity/fish/hurt2",
+        "pitch": 1.8
+      },
+      {
+        "name": "minecraft:entity/fish/hurt3",
+        "pitch": 1.8
+      },
+      {
+        "name": "minecraft:entity/fish/hurt4",
+        "pitch": 1.8
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brine_shrimp.hurt"
+  },
+  "entity.brine_shrimp.death": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/tadpole/death1",
+        "pitch": 1.5
+      },
+      {
+        "name": "minecraft:mob/tadpole/death2",
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brine_shrimp.death"
+  },
+  "entity.brine_shrimp.flop": {
+    "sounds": [
+      {
+        "name": "minecraft:entity/fish/flop1",
+        "pitch": 1.8,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:entity/fish/flop2",
+        "pitch": 1.8,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:entity/fish/flop3",
+        "pitch": 1.8,
+        "volume": 0.5
+      },
+      {
+        "name": "minecraft:entity/fish/flop4",
+        "pitch": 1.8,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brine_shrimp.flop"
+  },
+  "item.bucket.empty_brine_shrimp": {
+    "sounds": [
+      {
+        "name": "minecraft:item/bucket/empty_fish1",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/bucket/empty_fish2",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/bucket/empty_fish3",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.shallows.item.bucket.empty_brine_shrimp"
+  },
+  "item.bucket.fill_brine_shrimp": {
+    "sounds": [
+      {
+        "name": "minecraft:item/bucket/fill_fish1",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/bucket/fill_fish2",
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:item/bucket/fill_fish3",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.shallows.item.bucket.fill_brine_shrimp"
+  },
+  "entity.brined.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/husk/idle1",
+        "pitch": 0.75
+      },
+      {
+        "name": "minecraft:mob/husk/idle2",
+        "pitch": 0.75
+      },
+      {
+        "name": "minecraft:mob/husk/idle3",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brined.ambient"
+  },
+  "entity.brined.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/husk/hurt1",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/husk/hurt2",
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:block/calcite/break1",
+        "pitch": 1.3,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/calcite/break2",
+        "pitch": 1.3,
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brined.hurt"
+  },
+  "entity.brined.death": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/husk/death1",
+        "pitch": 0.75
+      },
+      {
+        "name": "minecraft:mob/husk/death2",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brined.death"
+  },
+  "entity.brined.step": {
+    "sounds": [
+      {
+        "name": "minecraft:mob/husk/step1",
+        "pitch": 0.9
+      },
+      {
+        "name": "minecraft:mob/husk/step2",
+        "pitch": 0.9
+      },
+      {
+        "name": "minecraft:mob/husk/step3",
+        "pitch": 0.9
+      },
+      {
+        "name": "minecraft:mob/husk/step4",
+        "pitch": 0.9
+      },
+      {
+        "name": "minecraft:mob/husk/step5",
+        "pitch": 0.9
+      }
+    ]
+  },
+  "entity.brined.wake": {
+    "sounds": [
+      {
+        "name": "minecraft:block/amethyst_cluster/break1",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break2",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break3",
+        "pitch": 0.6
+      },
+      {
+        "name": "minecraft:block/amethyst_cluster/break4",
+        "pitch": 0.6
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brined.wake"
+  },
+  "entity.brined.dissolve": {
+    "sounds": [
+      {
+        "name": "minecraft:random/fizz",
+        "pitch": 1.2,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.shallows.entity.brined.dissolve"
+  },
+  "ambient.salt_flats.additions": {
+    "sounds": [
+      {
+        "name": "minecraft:block/dry_grass/wind1",
+        "pitch": 1.1,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:block/dry_grass/wind2",
+        "pitch": 1.1,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:block/dry_grass/wind3",
+        "pitch": 1.1,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:block/dry_grass/wind4",
+        "pitch": 1.1,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:block/dry_grass/wind5",
+        "pitch": 1.1,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:block/dry_grass/wind6",
+        "pitch": 1.1,
+        "volume": 0.4
+      }
+    ]
+  }
+}

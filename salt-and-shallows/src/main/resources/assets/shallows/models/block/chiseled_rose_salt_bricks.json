@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "shallows:block/chiseled_rose_salt_bricks"
+  }
+}

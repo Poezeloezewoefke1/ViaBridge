@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "net.saltshallows.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VanillaBiomeParametersMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

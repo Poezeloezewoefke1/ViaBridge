@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "shallows:block/salt_pan"
+    },
+    "stage=1": {
+      "model": "shallows:block/salt_pan_brine"
+    },
+    "stage=2": {
+      "model": "shallows:block/salt_pan_drying"
+    },
+    "stage=3": {
+      "model": "shallows:block/salt_pan_salt"
+    }
+  }
+}

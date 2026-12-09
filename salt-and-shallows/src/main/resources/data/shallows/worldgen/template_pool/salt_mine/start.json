@@ -1,0 +1,14 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shallows:salt_mine",
+        "processors": "shallows:salt_mine",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

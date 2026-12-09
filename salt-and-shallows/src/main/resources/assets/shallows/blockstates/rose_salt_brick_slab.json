@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "shallows:block/rose_salt_brick_slab"
+    },
+    "type=double": {
+      "model": "shallows:block/rose_salt_bricks"
+    },
+    "type=top": {
+      "model": "shallows:block/rose_salt_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "shallows:rose_salt",
+  "result": {
+    "count": 1,
+    "id": "shallows:polished_rose_salt"
+  }
+}

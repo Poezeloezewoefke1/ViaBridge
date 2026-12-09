@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "shallows",
+  "version": "${version}",
+  "name": "Salt & Shallows",
+  "description": "A Minecraft update about salt flats and pink brine shallows: the Salt Flats biome, the Rose Salt building set, Salt Lamps and Salt Pans, Flamingos, Brine Shrimp, the Brined, Saltworks and Salt Mines.",
+  "authors": ["Salt & Shallows team"],
+  "icon": "assets/shallows/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.saltshallows.ShallowsMod"],
+    "client": ["net.saltshallows.client.ShallowsClient"]
+  },
+  "mixins": ["shallows.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

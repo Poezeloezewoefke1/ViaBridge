@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "shallows:rose_salt_bricks",
+  "result": {
+    "count": 1,
+    "id": "shallows:rose_salt_brick_wall"
+  }
+}

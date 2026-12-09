@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 81944007,
+    "spacing": 34,
+    "separation": 12
+  },
+  "structures": [
+    {
+      "structure": "shallows:salt_mine",
+      "weight": 1
+    }
+  ]
+}

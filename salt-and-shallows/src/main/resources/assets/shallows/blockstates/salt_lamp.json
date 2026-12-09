@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "shallows:block/salt_lamp"
+    },
+    "lit=false": {
+      "model": "shallows:block/salt_lamp_off"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "shallows:block/rose_salt_bricks",
+    "side": "shallows:block/rose_salt_bricks",
+    "top": "shallows:block/rose_salt_bricks"
+  }
+}
